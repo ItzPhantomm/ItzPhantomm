@@ -4,7 +4,8 @@
 
 <p align="center">
   <a href="https://github.com/ItzPhantomm?tab=repositories"><img src="https://img.shields.io/badge/Repositories-Public_Index-09090B?style=flat-square&labelColor=000000&color=FAFAFA" alt="Repositories" /></a>
-  <a href="https://x.com/phantom_dev"><img src="https://img.shields.io/badge/X-@phantom__dev-09090B?style=flat-square&labelColor=000000&color=D4D4D8" alt="X / Twitter" /></a>
+  <a href="https://discord.com/users/1449235608022286347"><img src="https://img.shields.io/badge/Discord-1449235608022286347-09090B?style=flat-square&labelColor=000000&color=E4E4E7" alt="Discord" /></a>
+  <a href="https://x.com/phantom_dev"><img src="https://img.shields.io/badge/X-@phantom__dev-09090B?style=flat-square&labelColor=000000&color=A1A1AA" alt="X / Twitter" /></a>
   <a href="https://github.com/ItzPhantomm"><img src="https://img.shields.io/badge/Architecture-Monochrome_Systems-09090B?style=flat-square&labelColor=000000&color=27272A" alt="Architecture" /></a>
 </p>
 
