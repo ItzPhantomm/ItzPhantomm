@@ -1,0 +1,54 @@
+<svg width="580" height="280" viewBox="0 0 580 280" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <style>
+    @keyframes fadeLine1 { 0%, 10% { opacity: 0; } 20%, 92% { opacity: 1; } 100% { opacity: 0.7; } }
+    @keyframes fadeLine2 { 0%, 22% { opacity: 0; } 32%, 92% { opacity: 1; } 100% { opacity: 0.7; } }
+    @keyframes fadeLine3 { 0%, 34% { opacity: 0; } 44%, 92% { opacity: 1; } 100% { opacity: 0.7; } }
+    @keyframes fadeLine4 { 0%, 46% { opacity: 0; } 56%, 92% { opacity: 1; } 100% { opacity: 0.7; } }
+    @keyframes blinkCursor { 0%, 49% { opacity: 1; } 50%, 100% { opacity: 0; } }
+    .l1 { animation: fadeLine1 10s ease-in-out infinite; }
+    .l2 { animation: fadeLine2 10s ease-in-out infinite; }
+    .l3 { animation: fadeLine3 10s ease-in-out infinite; }
+    .l4 { animation: fadeLine4 10s ease-in-out infinite; }
+    .cur { animation: blinkCursor 1s steps(2, start) infinite; }
+  </style>
+
+  <!-- Outer shell -->
+  <rect width="580" height="280" rx="12" fill="#050507" stroke="#27272A"/>
+  <!-- Window chrome -->
+  <rect x="0.5" y="0.5" width="579" height="36" rx="11.5" fill="#09090B" stroke="#18181B"/>
+  <circle cx="22" cy="18" r="4" fill="#3F3F46"/>
+  <circle cx="38" cy="18" r="4" fill="#27272A"/>
+  <circle cx="54" cy="18" r="4" fill="#18181B"/>
+  <text x="290" y="22" text-anchor="middle" fill="#71717A" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5">phantom@core: ~/architecture</text>
+
+  <!-- Terminal output -->
+  <g font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12.5">
+    <text x="24" y="70" fill="#71717A">$</text>
+    <text x="40" y="70" fill="#FAFAFA" font-weight="600">cat spec.json</text>
+
+    <g class="l1">
+      <text x="24" y="102" fill="#52525B">01</text>
+      <text x="52" y="102" fill="#A1A1AA">"focus":</text>
+      <text x="130" y="102" fill="#FAFAFA">"AI Runtimes, Async Engines, CLIs"</text>
+    </g>
+    <g class="l2">
+      <text x="24" y="130" fill="#52525B">02</text>
+      <text x="52" y="130" fill="#A1A1AA">"languages":</text>
+      <text x="158" y="130" fill="#E4E4E7">["Python", "TypeScript", "Go", "Rust"]</text>
+    </g>
+    <g class="l3">
+      <text x="24" y="158" fill="#52525B">03</text>
+      <text x="52" y="158" fill="#A1A1AA">"protocols":</text>
+      <text x="158" y="158" fill="#D4D4D8">["MCP", "HTTP/SSE", "SQLite WAL"]</text>
+    </g>
+    <g class="l4">
+      <text x="24" y="186" fill="#52525B">04</text>
+      <text x="52" y="186" fill="#A1A1AA">"ethos":</text>
+      <text x="130" y="186" fill="#FAFAFA">"Zero bloat. Verifiable state."</text>
+    </g>
+
+    <text x="24" y="232" fill="#71717A">$</text>
+    <text x="40" y="232" fill="#A1A1AA">shipping --mode=production</text>
+    <rect class="cur" x="244" y="220" width="8" height="14" rx="1" fill="#FAFAFA"/>
+  </g>
+</svg>
